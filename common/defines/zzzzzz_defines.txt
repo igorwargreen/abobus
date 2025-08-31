@@ -1,0 +1,32 @@
+﻿NCulture = {
+	DEFAULT_MAX_TRADITIONS = 6
+	INNOVATION_PROGRESS_CHANCE_FROM_FASCINATION_PER_LEARNING_LEVEL = 2.5
+}
+NTitle = {
+	DRIFT_MONTHLY_PROGRESS_INCREASE = 1
+	DRIFT_MONTHLY_PROGRESS_DECREASE = 0.5
+	DRIFT_PROGRESS_LIMIT = 600
+	DRIFT_ADJACENT_ACROSS_WATER_DISTANCE = 2
+}
+NDynasty = {
+	PERK_COST_BASE = 1000
+	PERK_COST_MULTIPLIER = 250
+}
+NCharacter = {
+	#Skill levels in loc are defined in 00_basic_values.txt, due to current script limitations. DO NOT UPDATE THESE WITHOUT CHANGING THOSE, and vice versa.
+	SKILL_LEVELS_VALUES = {
+		5 #poor
+		10 #avg
+		15 #good
+		20 #exc
+		68 #nice
+		69 #exc
+	}
+	SKILL_MODIFIER_OFFSET = -10	# skill modifiers with offset add this from skill value (see common/modifiers/00_basic_modifiers.txt)
+}
+NCharacterOpinion = {
+	SKILL_DIPLOMACY_MULT = 1.5
+}
+NDomain = {
+	STEWARDSHIP_SKILL_FOR_DOMAIN_LIMIT_INCREASE = 5
+}
