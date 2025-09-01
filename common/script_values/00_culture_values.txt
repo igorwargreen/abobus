@@ -637,7 +637,7 @@ court_position_aptitude_family_business_value = {
 			is_close_family_of = liege
 		}
 		add = {
-			value = 20
+			value = 40
 			desc = tradition_family_entrepreneurship_name
 		}
 	}

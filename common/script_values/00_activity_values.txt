@@ -1911,7 +1911,7 @@ funeral_end_legitimacy_gain = {
 
 ### CAMP PARTY STUFF
 standard_camp_party_cooldown_time = {
-	value = 2
+	value = 1
 	if = {
 		limit = {
 			root.culture = {

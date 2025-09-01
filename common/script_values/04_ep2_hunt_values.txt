@@ -35,7 +35,7 @@ hunt_good_option_cost = {
 }
 
 standard_hunting_cooldown_time = {
-	value = 2
+	value = 1
 	if = {
 		limit = {
 			root.culture = { has_cultural_parameter = more_frequent_hunts }
